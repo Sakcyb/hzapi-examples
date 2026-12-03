@@ -1,0 +1,17 @@
+{
+  "name": "hzapi-examples-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal Node.js samples for the HZAPI gateway (OpenAI SDK)",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "models": "node --env-file=../.env list-models.mjs",
+    "chat": "node --env-file=../.env chat-completions.mjs",
+    "responses": "node --env-file=../.env responses.mjs"
+  },
+  "dependencies": {
+    "openai": ">=4.100.0"
+  }
+}
