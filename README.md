@@ -1,10 +1,10 @@
 # hzapi-examples
 
-Minimal, runnable samples for calling the **HZAPI** gateway (public brand: **HZ AI**, <https://hziai.cc/>) with the official OpenAI and Anthropic SDKs, plus `curl`.
+Minimal, runnable samples for calling the **HZAPI** gateway (public brand: **HZ AI**, <https://hziai.cc/?utm_source=github&utm_medium=readme&utm_campaign=hzapi-examples>) with the official OpenAI and Anthropic SDKs, plus `curl`.
 
-[简体中文](README.zh-CN.md) · [Docs / tutorials](docs/) · Official guide: <https://hziai.cc/guide/> · Model plaza: <https://hziai.cc/model-plaza/>
+[简体中文](README.zh-CN.md) · [Docs / tutorials](docs/) · Official guide: <https://hziai.cc/guide/?utm_source=github&utm_medium=readme&utm_campaign=hzapi-examples> · Model plaza: <https://hziai.cc/model-plaza/?utm_source=github&utm_medium=readme&utm_campaign=hzapi-examples>
 
-HZAPI is an LLM API gateway. According to its official docs it passes through three protocols natively: **Anthropic Messages**, **OpenAI Responses** and **OpenAI Chat Completions**. Billing is usage-based; live rates are on the HZ AI [model plaza](https://hziai.cc/model-plaza/) and [pricing](https://hziai.cc/pricing/) pages. This repo makes no claims about prices, SLAs or which models you can use; check the official pages.
+HZAPI is an LLM API gateway. According to its official docs it passes through three protocols natively: **Anthropic Messages**, **OpenAI Responses** and **OpenAI Chat Completions**. Billing is usage-based; live rates are on the HZ AI [model plaza](https://hziai.cc/model-plaza/?utm_source=github&utm_medium=readme&utm_campaign=hzapi-examples) and [pricing](https://hziai.cc/pricing/?utm_source=github&utm_medium=readme&utm_campaign=hzapi-examples) pages. This repo makes no claims about prices, SLAs or which models you can use; check the official pages.
 
 ## The one rule that causes most 404s
 
@@ -67,6 +67,11 @@ If you get `model_not_found`, the model isn't in your token's group. Pick an ID 
 | Dify (OpenAI-API-compatible provider) | [docs/en/02-dify.md](docs/en/02-dify.md) | [docs/zh/02-dify.md](docs/zh/02-dify.md) |
 | n8n OpenAI node with a custom Base URL | [docs/en/03-n8n.md](docs/en/03-n8n.md) | [docs/zh/03-n8n.md](docs/zh/03-n8n.md) |
 | Cursor, Cline, Continue, Cherry Studio | [docs/en/04-cursor-cline-continue-cherry-studio.md](docs/en/04-cursor-cline-continue-cherry-studio.md) | [docs/zh/04-cursor-cline-continue-cherry-studio.md](docs/zh/04-cursor-cline-continue-cherry-studio.md) |
+| Codex CLI custom provider: `404 ... /responses`, `wire_api = "chat"` removed | [docs/en/05-codex-cli-custom-provider.md](docs/en/05-codex-cli-custom-provider.md) | |
+| Streams that stop mid-response: `stream disconnected before completion`, incomplete chunked read, 504 | [docs/en/06-streaming-disconnects.md](docs/en/06-streaming-disconnects.md) | |
+| OpenAI SDK custom `base_url`: 404 `Invalid URL (POST /chat/completions)`, 401, `model_not_found` | [docs/en/07-openai-sdk-custom-base-url.md](docs/en/07-openai-sdk-custom-base-url.md) | |
+
+Also see the gateway-neutral config templates for Claude Code, Codex CLI, Continue, Aider and Cline, plus a protocol probe script: [Sakcyb/llm-gateway-client-configs](https://github.com/Sakcyb/llm-gateway-client-configs).
 
 ## Common errors
 
@@ -81,6 +86,10 @@ If you get `model_not_found`, the model isn't in your token's group. Pick an ID 
 | 502 / 504 / timeouts | Long reasoning, or a proxy cutting idle connections | Stream, and use a 180s+ client timeout |
 
 When asking support for help, send only the **last 4 characters** of the key, the model name and the approximate time, never the full key.
+
+## Maintainer
+
+I maintain HZAPI (HZ AI), the gateway these samples use. The code is MIT and works against any OpenAI- or Anthropic-compatible endpoint if you change `HZAPI_BASE_URL`.
 
 ## Safety
 
