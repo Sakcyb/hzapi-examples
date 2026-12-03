@@ -87,6 +87,13 @@ Also see the gateway-neutral config templates for Claude Code, Codex CLI, Contin
 
 When asking support for help, send only the **last 4 characters** of the key, the model name and the approximate time, never the full key.
 
+## Further reading
+
+- [Why your LLM gateway returns 404: the /v1 rule for Claude Code vs OpenAI SDKs](https://dev.to/hzapi/why-your-llm-gateway-returns-404-the-v1-rule-for-claude-code-vs-openai-sdks-4pli) (DEV.to)
+- [OpenAI SDK with a custom base_url: fixing 404 "Invalid URL (POST /chat/completions)", 401 and model_not_found](https://dev.to/hzapi/openai-sdk-with-a-custom-baseurl-fixing-404-invalid-url-post-chatcompletions-401-and-58pk) (DEV.to)
+- Blog: [HZAPI Dev Notes on Hashnode](https://hzapi.hashnode.dev)
+- Medium: [medium.com/@hzapi](https://medium.com/@hzapi)
+
 ## Maintainer
 
 I maintain HZAPI (HZ AI), the gateway these samples use. The code is MIT and works against any OpenAI- or Anthropic-compatible endpoint if you change `HZAPI_BASE_URL`.
